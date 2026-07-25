@@ -1,117 +1,172 @@
-<h1 align="center">Hi 👋, I'm Dillip Parida</h1>
+<h1 align="center">
+  Hi 👋, I'm <span style="color:#00BFFF;">Dillip Parida</span>
+</h1>
 
-<h3 align="center">Java Developer | DevOps Engineer | AWS Cloud Enthusiast</h3>
+<h3 align="center">
+Java Developer | Spring Boot | DevOps | AWS Cloud Enthusiast
+</h3>
 
 <p align="center">
-Passionate about building scalable Java applications and automating deployments using modern DevOps tools.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=850&lines=Java+Developer;Spring+Boot+Developer;DevOps+Engineer;AWS+Cloud+Learner;Docker+%7C+Kubernetes+%7C+Jenkins;Always+Learning+New+Technologies" />
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-- 🎓 MCA Graduate from GIET University
-- 💻 Java Developer with knowledge of Spring Boot & REST APIs
-- ☁️ Learning AWS Cloud & DevOps
-- 🐳 Hands-on experience with Docker, Kubernetes & Jenkins
-- 🔧 Interested in CI/CD Automation and Cloud Infrastructure
-- 🌱 Currently improving Java, Spring Boot, Microservices and AWS
-- 📫 Email: **dillipparida2001@gmail.com**
-- 📍 Bengaluru, India
+💻 Passionate Java Developer with hands-on experience in building backend applications using Java, Spring Boot, Hibernate, JDBC, and REST APIs.
 
----
+☁️ Interested in Cloud Computing, DevOps Automation, and CI/CD.
 
-## 🛠️ Tech Stack
+🐳 I enjoy building scalable applications and automating deployments using Docker, Kubernetes, Jenkins, Terraform, and AWS.
 
-### Programming Languages
-- Java
-- Python
-- 
+🌱 Currently learning
 
-### Backend
-- Spring Boot
+- Microservices
 - Spring Security
-- Hibernate
-- JDBC
-- REST API
-- Servlet
-
-### Frontend
-- HTML
-- CSS
-- JavaScript
-
-### Database
-- SQL
-- MySQL
-
-### DevOps
-- Git
-- GitHub
-- Maven
-- Jenkins
-- Docker
 - Kubernetes
 - Terraform
-- Ansible
-- Shell Scripting
+- AWS DevOps
 
-### Cloud
-- AWS
-  - EC2
-  - S3
-  - IAM
-  - VPC
-  - RDS
-  - EBS
-  - Auto Scaling
+🎯 Career Goal
 
-### Tools
-- IntelliJ IDEA
-- Eclipse
-- VS Code
-- Postman
+To become a skilled Java Backend & DevOps Engineer by building scalable applications and cloud-native solutions.
 
 ---
 
-## 📂 Featured Projects
+# 💼 Featured Projects
 
-### 🏠 OneFines - Property Rental & Booking System
+## 🏠 OneFines – Property Rental & Booking Management System
 
-**Tech Stack:** Java, Spring Boot, Hibernate, MySQL, REST API
+### Technologies
 
-✔ User Authentication
+Java • Spring Boot • Hibernate • MySQL • REST API • HTML • CSS • JavaScript • Git • Postman
 
-✔ Property Management
+### Features
 
-✔ Booking System
+✅ User Authentication
 
-✔ REST APIs
+✅ Property Management
 
-✔ MySQL Database
+✅ Booking Management
 
----
+✅ Notifications
 
-### 🚀 Docker CI/CD Pipeline
+✅ Reporting
 
-Automated Docker image build and deployment using:
-
-- Jenkins
-- Docker
-- Docker Hub
-- Git
-- Shell Script
-
-Pipeline automatically:
-
-- Pulls source code
-- Builds Docker Image
-- Runs Container
-- Pushes Image to DockerHub
+✅ REST API Development
 
 ---
 
-## 📜 Certifications
+## 🚀 Automated Docker CI/CD Pipeline
+
+### Technologies
+
+Jenkins • Docker • DockerHub • Git • Shell Scripting
+
+### Features
+
+✔ Pull Source Code
+
+✔ Build Docker Image
+
+✔ Run Docker Container
+
+✔ Push Image to DockerHub
+
+✔ CI/CD Automation
+
+---
+
+# 🛠 Tech Stack
+
+## 👨‍💻 Programming Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+---
+
+## 🗄 Query Language
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## 🌐 Frontend
+
+HTML
+
+CSS
+
+JavaScript
+
+---
+
+## ⚙ Backend
+
+Spring Boot
+
+Hibernate
+
+Spring Security
+
+JDBC
+
+Servlet
+
+REST API
+
+---
+
+## 🗄 Database
+
+MySQL
+
+---
+
+## 🚀 DevOps
+
+Git
+
+GitHub
+
+Maven
+
+Jenkins
+
+Docker
+
+Kubernetes
+
+Terraform
+
+Ansible
+
+Shell Scripting
+
+---
+
+## ☁ Cloud
+
+AWS EC2
+
+AWS IAM
+
+AWS VPC
+
+AWS S3
+
+AWS RDS
+
+AWS EBS
+
+Auto Scaling
+
+---
+
+# 📜 Certifications
 
 🏆 Java Full Stack Developer – JSpiders
 
@@ -119,45 +174,56 @@ Pipeline automatically:
 
 ---
 
-## 🌐 Connect With Me
+# 📊 GitHub Statistics
 
-💼 LinkedIn
+<p align="center">
 
-https://linkedin.com/in/dillipparida7205
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
 
-📧 Email
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
 
-dillipparida2001@gmail.com
+</p>
 
----
+<p align="center">
 
-## 📊 GitHub Stats
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
 
-![Dillip's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME)
+</p>
 
 ---
 
-## 💡 Quote
+# 🏆 GitHub Trophies
 
-> "Code. Automate. Deploy. Repeat."
+<p align="center">
 
-⭐ Thanks for visiting my profile!
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true"/>
 
-<!--
-**DILLIP7205/DILLIP7205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🌍 Connect With Me
+
+📧 Email: **dillipparida2001@gmail.com**
+
+💼 LinkedIn: **linkedin.com/in/dillipparida7205**
+
+📍 Bengaluru, India
+
+---
+
+# 💡 Quote
+
+> "Every expert was once a beginner. Keep learning, keep building, and never stop improving."
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=0e75b6&style=flat"/>
+
+</p>
+
+<h3 align="center">
+⭐ Thanks for visiting my profile ⭐
+</h3>
